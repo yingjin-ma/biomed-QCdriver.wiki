@@ -2,6 +2,8 @@
 
 ## OpenMolcas Parallel Test 
 
+###  8.4-v21.06-intel + intelMKL
+
 * compiler/intel/2019.4.243
 * mpi/intelmpi/2021.1.1 
 * GA/5.6_Intel-2019_IntelMPI-2021.1.1 
@@ -29,4 +31,12 @@
 128   (4nodes)   |18|59|137|23|244|315|65
 128S  (4nodes)   |34|57|132|24|201|297|75
 128S2 (4nodes)   |29|64|135|21|334|289|63
-              
+  
+            
+###  8.4-v21.06 GNU + OpenBLAS
+
+OpenBLAS
+make USE_OPENMP=1 NO_LAPACK=0 INTERFACE64=1
+make PREFIX=/public/home/mayj/Quantum_Soft/OpenBLAS-git/v2 install
+
+FC=mpif90 CC=mpicc CXX=mpic++ ccmake ../
