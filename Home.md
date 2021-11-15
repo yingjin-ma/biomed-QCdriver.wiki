@@ -40,3 +40,10 @@ make USE_OPENMP=1 NO_LAPACK=0 INTERFACE64=1
 make PREFIX=/public/home/mayj/Quantum_Soft/OpenBLAS-git/v2 install
 
 FC=mpif90 CC=mpicc CXX=mpic++ ccmake ../
+
+8.4-v21.06-GNU-OpenBLAS | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 
+---|---|---|---|---|---|---|---|
+32              |3|30|133|3|180|394|3225
+32AG            |3|29|135|3|180|300|3213
+64              |4|28|119|6|112|267|3209
+128             |4|35|118|7|167|299|3284 
