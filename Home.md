@@ -2,7 +2,7 @@
 
 ## OpenMolcas Parallel Test 
 
-###  8.4-v21.06-intel + intelMKL
+###  8.4-v21.06-intel + GA + IntelMKL2021.1.1(active SCALAPACK)
 
 * compiler/intel/2019.4.243
 * mpi/intelmpi/2021.1.1 
