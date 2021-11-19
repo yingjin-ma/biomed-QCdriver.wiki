@@ -47,7 +47,7 @@ Parallel: ON (GA=ON)
 2nx2c (16ND,4/32) |6|17|80|6|39|167|35
 
               
-###  8.4-v21.06 GNU + GA + SCALAPACK + IntelMKL2021.1.1
+###  8.4-v21.06 GNU + GA + IntelMKL2021.1.1(active SCALAPACK)
 
 C Compiler ID: GNU
 C flags: -std=gnu99 -fopenmp
@@ -57,7 +57,7 @@ Definitions: _MOLCAS_;_I8_;_LINUX_;_MOLCAS_MPP_;_SCALAPACK_;_GA_
 Parallel: ON (GA=ON)
 
 
-8.4-v21.06-GNU-SCA | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 
+8.4-v21.06-GNU-MKL | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 
 ---|---|---|---|---|---|---|---|
 4n x 8c (4ND,numa)|5|74|2386|4|632|3735|474   
 4n x 8c (4ND,numa,AG)|4|80|2875|6|751|4563|486  
