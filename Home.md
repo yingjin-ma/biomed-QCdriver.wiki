@@ -12,6 +12,13 @@
 * CMake/3.21.2 
 * Python/3.9.7
 
+C Compiler ID: Intel
+C flags: -std=gnu99 -qopenmp
+Fortran Compiler ID: Intel
+Fortran flags: -fpp -i8 -r8 -heap-arrays -qopenmp
+Definitions: _MOLCAS_;_I8_;_LINUX_;_MOLCAS_MPP_;_SCALAPACK_;_GA_
+Parallel: ON (GA=ON)
+
 8.4-v21.06-intel | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 (error)
 ---|---|---|---|---|---|---|---|
 1                |3|31|1523|-|151|2465|1234 
@@ -40,6 +47,22 @@
 2nx2c (16ND,4/32) |6|17|80|6|39|167|35
 
               
+###  8.4-v21.06 GNU + GA + SCALAPACK + IntelMKL2021.1.1
+
+C Compiler ID: GNU
+C flags: -std=gnu99 -fopenmp
+Fortran Compiler ID: GNU
+Fortran flags: -fno-aggressive-loop-optimizations -cpp -fdefault-integer-8 -fopenmp
+Definitions: _MOLCAS_;_I8_;_LINUX_;_MOLCAS_MPP_;_SCALAPACK_;_GA_
+Parallel: ON (GA=ON)
+
+
+8.4-v21.06-GNU-SCA | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 
+---|---|---|---|---|---|---|---|
+4n x 8c (4ND,numa)|5|74|2386|4|632|3735|474   
+4n x 8c (4ND,numa,AG)|4|80|2875|6|751|4563|486  
+
+
 ###  8.4-v21.06 GNU + OpenBLAS
 
 OpenBLAS
@@ -47,6 +70,13 @@ make USE_OPENMP=1 NO_LAPACK=0 INTERFACE64=1
 make PREFIX=/public/home/mayj/Quantum_Soft/OpenBLAS-git/v2 install
 
 FC=mpif90 CC=mpicc CXX=mpic++ ccmake ../
+
+C Compiler ID: GNU
+C flags: -std=gnu99 -fopenmp
+Fortran Compiler ID: GNU
+Fortran flags: -fno-aggressive-loop-optimizations -cpp -fdefault-integer-8 -fopenmp
+Definitions: _MOLCAS_;_I8_;_LINUX_;_MOLCAS_MPP_;_GA_
+Parallel: ON (GA=ON)
 
 8.4-v21.06-GNU-OpenBLAS | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 
 ---|---|---|---|---|---|---|---|
