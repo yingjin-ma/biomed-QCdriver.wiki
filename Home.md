@@ -2,7 +2,33 @@
 
 ## OpenMolcas Parallel Test 
 
-###  8.4-v21.06-intel + GA + IntelMKL2021.1.1(active SCALAPACK)
+module load apps/anaconda3/2019.10
+module load apps/openmolcas/24Jan20/hpcx-2.4.1-gcc-7.3.1
+export MOLCAS=/public/software/apps/openmolcas/24Apr20/hpcx-2.4.1-intel-2017.5.149
+
+C Compiler ID: GNU
+C flags: -std=gnu99
+Fortran Compiler ID: GNU
+Fortran flags: -fno-aggressive-loop-optimizations -cpp -fdefault-integer-8
+Definitions: _MOLCAS_;_I8_;_LINUX_;_GA_;_MOLCAS_MPP_;_OPENBLAS_
+Parallel: ON (GA=ON)
+
+8.4-v19.11-intel(GNU?) | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 (error)
+---|---|---|---|---|---|---|---|
+1                |1|27|1197|-|133|1951|1246
+2                |1|28|618|1|135|1055|2164
+4                |2|27|328|1|131|597|1583
+8                |1|26|188|1|121|378|2017
+16               |2|24|138|1|104|274|2997
+32               |3|26|136|2|110|283|- 
+64               |5|27|139|8|82|414|- 
+64-OMP           |5|29|213|3|125|384|3221 
+128              |6|33|133|8|108|275|- 
+256              |5|49|151|10|188|291|- 
+512              |6|79|168|7|483|304|- 
+1024             |6|145|190|7|1061|-|- 
+
+###  8.4-v.06-intel + GA + IntelMKL2021.1.1(active SCALAPACK)
 
 * compiler/intel/2019.4.243
 * mpi/intelmpi/2021.1.1 
