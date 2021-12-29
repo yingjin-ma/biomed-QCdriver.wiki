@@ -123,3 +123,16 @@ Parallel: ON (GA=ON)
 8n x 4c (4ND)   |4|32|105|5|121|280|1556
 8n x 2c (4ND)   |4|31|110|5|125|255|2688
 128             |4|35|118|7|167|299|3284 
+
+###  8.4-v21.06 GNU + OpenBLAS + ROCm
+
+C Compiler ID: GNU
+C flags: -std=gnu99
+Fortran Compiler ID: GNU
+Fortran flags: -fno-aggressive-loop-optimizations -fno-underscoring -cpp -fdefault-integer-8 -fmax-stack-var-size=1048576
+Definitions: _MOLCAS_;_I8_;_LINUX_;_ROCM_BLAS_
+Parallel: OFF (GA=ON)
+
+8.4-v21.06-GNU-OpenBLAS | gateway | seward | rasscf | expbas | seward | rasscf | caspt2 
+---|---|---|---|---|---|---|---|
+32              |3|21|1049|1|116|1865|-
